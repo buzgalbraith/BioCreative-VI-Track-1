@@ -1,1 +1,2 @@
 # BioCreative-VI-Track-1
+Reupload of BioCreative VI Track 1 material which I can not find elsewhere used to be stored at `https://biocreative.bioinformatics.udel.edu/media/store/files/2017/BioIDtraining_2.tar.gz`
